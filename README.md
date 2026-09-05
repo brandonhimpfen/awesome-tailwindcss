@@ -1,4 +1,4 @@
-# Awesome Tailwind CSS [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awesomelistsio/awesome)
+# Awesome Tailwind CSS [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
 [![DOI](https://zenodo.org/badge/1031059860.svg)](https://doi.org/10.5281/zenodo.19682076)  
 [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) &nbsp; 
@@ -96,9 +96,9 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- **[Awesome CSS](https://github.com/awesomelistsio/awesome-css)** – Styles and utilities for front-end development.
-- **[Awesome HTML5](https://github.com/awesomelistsio/awesome-html5)** – Semantic markup and elements.
-- **[Awesome Frontend Development](https://github.com/awesomelistsio/awesome-front-end-development)** – Tools and resources for modern front-end development.
+- **[Awesome CSS](https://github.com/brandonhimpfen/awesome-css)** – Styles and utilities for front-end development.
+- **[Awesome HTML5](https://github.com/brandonhimpfen/awesome-html5)** – Semantic markup and elements.
+- **[Awesome Frontend Development](https://github.com/brandonhimpfen/awesome-front-end-development)** – Tools and resources for modern front-end development.
   
 ## Contribute
 
